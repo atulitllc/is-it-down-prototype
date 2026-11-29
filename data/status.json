@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:13:11+00:00",
+ "generated_at": "2026-11-29T02:05:32+00:00",
  "services": {
   "discord": {
    "source": "https://discordstatus.com/api/v2/status.json",
@@ -13,7 +13,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:11+00:00"
+   "fetched_at": "2026-11-29T02:05:32+00:00"
   },
   "reddit": {
    "source": "https://www.redditstatus.com/api/v2/status.json",
@@ -27,7 +27,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:11+00:00"
+   "fetched_at": "2026-11-29T02:05:32+00:00"
   },
   "chatgpt": {
    "source": "https://status.openai.com/api/v2/status.json",
@@ -41,21 +41,21 @@
      "indicator": "none"
     }
    },
-   "fetched_at": "2026-11-28T21:13:11+00:00"
+   "fetched_at": "2026-11-29T02:05:33+00:00"
   },
   "claude": {
    "source": "https://status.claude.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Claude",
-     "updated_at": "2026-11-28T18:24:29.060Z"
+     "updated_at": "2026-11-28T23:34:45.769Z"
     },
     "status": {
      "indicator": "minor",
      "description": "Partially Degraded Service"
     }
    },
-   "fetched_at": "2026-11-28T21:13:11+00:00"
+   "fetched_at": "2026-11-29T02:05:33+00:00"
   },
   "epic-games": {
    "source": "https://status.epicgames.com/api/v2/status.json",
@@ -69,7 +69,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:11+00:00"
+   "fetched_at": "2026-11-29T02:05:33+00:00"
   },
   "coinbase": {
    "source": "https://status.coinbase.com/api/v2/status.json",
@@ -83,7 +83,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:12+00:00"
+   "fetched_at": "2026-11-29T02:05:33+00:00"
   },
   "robinhood": {
    "source": "https://status.robinhood.com/api/v2/status.json",
@@ -97,7 +97,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:12+00:00"
+   "fetched_at": "2026-11-29T02:05:33+00:00"
   },
   "github": {
    "source": "https://www.githubstatus.com/api/v2/status.json",
@@ -111,21 +111,21 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:12+00:00"
+   "fetched_at": "2026-11-29T02:05:33+00:00"
   },
   "dropbox": {
    "source": "https://status.dropbox.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Dropbox",
-     "updated_at": "2026-11-27T16:27:20.348Z"
+     "updated_at": "2026-11-29T00:14:52.983Z"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:12+00:00"
+   "fetched_at": "2026-11-29T02:05:34+00:00"
   },
   "figma": {
    "source": "https://status.figma.com/api/v2/status.json",
@@ -139,7 +139,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:12+00:00"
+   "fetched_at": "2026-11-29T02:05:34+00:00"
   },
   "atlassian": {
    "source": "https://status.atlassian.com/api/v2/status.json",
@@ -153,7 +153,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:12+00:00"
+   "fetched_at": "2026-11-29T02:05:34+00:00"
   },
   "duolingo": {
    "source": "https://status.duolingo.com/api/v2/status.json",
@@ -167,7 +167,7 @@
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-11-28T21:13:12+00:00"
+   "fetched_at": "2026-11-29T02:05:34+00:00"
   }
  }
 }
