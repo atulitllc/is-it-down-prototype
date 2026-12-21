@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-21T01:16:23+00:00",
+ "generated_at": "2026-12-21T07:33:42+00:00",
  "services": {
   "discord": {
    "source": "https://discordstatus.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Discord",
-     "updated_at": "2026-12-20T16:53:41.747-08:00"
+     "updated_at": "2026-12-20T23:19:33.958-08:00"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:23+00:00"
+   "fetched_at": "2026-12-21T07:33:42+00:00"
   },
   "reddit": {
    "source": "https://www.redditstatus.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Reddit",
-     "updated_at": "2026-12-20T16:53:36.026-08:00"
+     "updated_at": "2026-12-20T23:19:30.581-08:00"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:23+00:00"
+   "fetched_at": "2026-12-21T07:33:42+00:00"
   },
   "chatgpt": {
    "source": "https://status.openai.com/api/v2/status.json",
@@ -41,133 +41,133 @@
      "indicator": "none"
     }
    },
-   "fetched_at": "2026-12-21T01:16:23+00:00"
+   "fetched_at": "2026-12-21T07:33:42+00:00"
   },
   "claude": {
    "source": "https://status.claude.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Claude",
-     "updated_at": "2026-12-21T00:54:08.161Z"
+     "updated_at": "2026-12-21T07:19:50.224Z"
     },
     "status": {
      "indicator": "minor",
      "description": "Partially Degraded Service"
     }
    },
-   "fetched_at": "2026-12-21T01:16:23+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "epic-games": {
    "source": "https://status.epicgames.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Epic Games Public",
-     "updated_at": "2026-12-21T00:53:07.551Z"
+     "updated_at": "2026-12-21T07:19:19.597Z"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:23+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "coinbase": {
    "source": "https://status.coinbase.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Coinbase",
-     "updated_at": "2026-12-19T23:58:14.085-08:00"
+     "updated_at": "2026-12-20T17:49:44.651-08:00"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:23+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "robinhood": {
    "source": "https://status.robinhood.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Robinhood",
-     "updated_at": "2026-12-20T16:52:46.694-08:00"
+     "updated_at": "2026-12-20T23:19:09.469-08:00"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:24+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "github": {
    "source": "https://www.githubstatus.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "GitHub",
-     "updated_at": "2026-12-21T00:53:17.915Z"
+     "updated_at": "2026-12-21T07:19:22.515Z"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:24+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "dropbox": {
    "source": "https://status.dropbox.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Dropbox",
-     "updated_at": "2026-12-19T14:38:57.792Z"
+     "updated_at": "2026-12-21T01:50:24.517Z"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:24+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "figma": {
    "source": "https://status.figma.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Figma",
-     "updated_at": "2026-12-21T00:52:46.712Z"
+     "updated_at": "2026-12-21T07:19:09.817Z"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:24+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "atlassian": {
    "source": "https://status.atlassian.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Atlassian",
-     "updated_at": "2026-12-21T00:53:23.152Z"
+     "updated_at": "2026-12-21T07:19:24.736Z"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:24+00:00"
+   "fetched_at": "2026-12-21T07:33:43+00:00"
   },
   "duolingo": {
    "source": "https://status.duolingo.com/api/v2/status.json",
    "data": {
     "page": {
      "name": "Duolingo",
-     "updated_at": "2026-12-20T19:52:49.788-05:00"
+     "updated_at": "2026-12-21T02:19:13.021-05:00"
     },
     "status": {
      "indicator": "none",
      "description": "All Systems Operational"
     }
    },
-   "fetched_at": "2026-12-21T01:16:24+00:00"
+   "fetched_at": "2026-12-21T07:33:44+00:00"
   }
  }
 }
